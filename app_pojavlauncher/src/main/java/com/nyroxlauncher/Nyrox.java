@@ -28,8 +28,8 @@ public final class Nyrox {
      * La versión de Nyrox que lleva dentro: la página del móvil es la misma del
      * ordenador, así que va con su número.
      */
-    public static final String VERSION = "0.2.6";
-    public static final int VERSION_CODIGO = 206;
+    public static final String VERSION = "0.2.7";
+    public static final int VERSION_CODIGO = 207;
 
     /**
      * Las herramientas de depuración del WebView (chrome://inspect), solo en las de
