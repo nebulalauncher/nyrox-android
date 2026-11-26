@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nyrox (ESTADO de LauncherMC, §74 y §75): todo por HTTPS. La de prueba (debug) deja
+     además un servidor de amigos de pruebas en el propio equipo o en el ordenador que
+     corre el emulador: src/debug/res/xml/network_security_config.xml. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

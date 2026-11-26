@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- El ancho lo pone servicios/zoom.ts: el del teléfono, en vertical (§74). -->
+    <meta name="viewport" content="width=device-width, viewport-fit=cover, user-scalable=no" />
+    <!-- La misma CSP que en el ordenador, más wss: y ws: para el servidor de amigos. Sin
+         cifrar solo llega a uno de pruebas en el propio equipo, y solo en la de prueba
+         (src/debug/res/xml/network_security_config.xml). La que se reparte se compila
+         sin ws: (NYROX_FINAL, vite.config.ts, §75). La red de los servicios va por Java. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' https: wss:;"
+    />
+    <title>Nyrox</title>
+    <style>
+      html, body { background: #0b0d16; margin: 0; }
+      .movil-fallo { color: #f3f4f8; font: 13px/1.5 monospace; padding: 24px; white-space: pre-wrap; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DnzoQhRj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNjeyvnB.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
