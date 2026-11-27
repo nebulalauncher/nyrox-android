@@ -331,6 +331,7 @@ public class NyroxBridge {
                     case "guardar": fragment.guardar(id, pedido, real(pedido.getString("ruta"))); break;
                     case "jugar": NyroxJuego.jugar(fragment, this, id, pedido); break;
                     case "instalar-loader": NyroxJuego.instalarLoader(fragment, this, id, pedido); break;
+                    case "optifine": NyroxOptiFine.abrir(fragment, this, id, pedido); break;
                     default: throw new IOException("Android no sabe hacer «" + tipo + "»");
                 }
             } catch (Throwable error) {
